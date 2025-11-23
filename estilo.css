@@ -1,0 +1,100 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #ff9a9e, #fecfef);
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+.card {
+    background: white;
+    max-width: 430px;
+    margin: 60px auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(255, 0, 80, 0.3);
+    animation: fadeIn 1.5s ease;
+}
+
+h1 {
+    color: #ff4d6d;
+    font-size: 2rem;
+}
+
+.foto-container {
+    margin-top: 15px;
+}
+
+.foto-container img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(255, 0, 90, 0.35);
+    animation: fadeIn 2s ease;
+}
+
+.message {
+    font-size: 1.2rem;
+    color: #444;
+    margin-top: 20px;
+}
+
+#btnSurprise {
+    background-color: #ff4d6d;
+    border: none;
+    padding: 12px 25px;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+#btnSurprise:hover {
+    background-color: #e63950;
+    transform: scale(1.05);
+}
+
+.hidden {
+    display: none;
+}
+
+#surpriseText {
+    margin-top: 20px;
+    font-size: 1.3rem;
+    color: #ff2e63;
+    animation: fadeIn 2s ease;
+}
+
+/* corazones flotando */
+.hearts-container {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.heart {
+    position: absolute;
+    color: #ff2e63;
+    font-size: 20px;
+    opacity: 0.7;
+    animation: floatUp 5s linear infinite;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) scale(1);
+        opacity: 0.8;
+    }
+    100% {
+        transform: translateY(-100vh) scale(1.8);
+        opacity: 0;
+    }
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
